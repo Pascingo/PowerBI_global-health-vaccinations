@@ -3,9 +3,7 @@
 **Eine datenjournalistische Geschichte über Kinderimpfungen weltweit, umgesetzt in Power BI.**
 
 [![Datenstory](https://img.shields.io/badge/Datenstory-PDF-red)](report/Impfungen_weltweit_Datenstory.pdf)
-![Power BI](https://img.shields.io/badge/Power%20BI-Report-F2C811?logo=powerbi&logoColor=black)
-![Data](https://img.shields.io/badge/Daten-WHO%2FUNICEF%20%C2%B7%20Weltbank-lightgrey)
-![HSLU](https://img.shields.io/badge/HSLU-Data%20Visualization-lightgrey)
+
 
 *English summary: A data-journalism story on childhood immunisation, built in Power BI. Since 2000 the number of "zero-dose" children (children who received no vaccine at all in their first year) has fallen by about 40 %. Countries affected by conflict and fragility have seen almost no progress: they account for a quarter of all births but half of all zero-dose children. Based on WHO/UNICEF immunisation estimates (WUENIC 2025) and World Bank data.*
 
